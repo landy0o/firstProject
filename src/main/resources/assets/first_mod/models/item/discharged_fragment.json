@@ -1,4 +1,6 @@
-
 {
-  "parent": "first_mod:block/discharged_fragment"
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "first_mod:item/discharged_fragment"
+  }
 }
