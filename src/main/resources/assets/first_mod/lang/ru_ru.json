@@ -1,0 +1,9 @@
+
+{
+  "block.first_mod.first_block": "Первый блок",
+  "block.first_mod.rubin_ore": "Рубиновая руда",
+  "block.first_mod.charged_glass": "Заряженное стекло",
+  "item.first_mod.discharged_fragment": "Разряженный осколок",
+  "block.first_mod.discharged_glass": "Разряженное стекло",
+  "creativetab.first_mod.main_tab": "Предметы мода"
+}

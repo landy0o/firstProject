@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "cookingtime": 20,
+  "experience": 0,
+  "ingredient": {
+    "item": "first_mod:discharged_glass"
+  },
+  "result": "first_mod:charged_glass"
+}

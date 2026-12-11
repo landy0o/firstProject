@@ -1,0 +1,16 @@
+resources/assets/first_mod/textures/block //текстуры
+
+resources/assets/first_mod/models/block //вид блока в игре (как выглядеть блок)/определяется как будет выглядеть каждая сторона блока
+
+resources/assets/first_mod/models/item //определяет как будет выглядеть предмет
+
+resources/assets/first_mod/blockstates //прописывает как выглядит кадждое из состояний предмета (окисление меди)/прописывает куда будет смотреть блок
+
+resources/assets/first_mod/lang // перевод названия предмета на разные языки
+
+resources/data/first_mod/loot_tables/blocks // что будет выпадать из блока при разрушении
+
+resources/data/minecraft/tags/blocks/needs_iron_tool.json // должен добываться как минимум заданным инструментом (уровень инструмента)
+
+resources/data/minecraft/tags/blocks/mineable/axe.json // должен добываться заданным типом инструментов
+
