@@ -6,6 +6,7 @@
   "item.first_mod.discharged_fragment": "Разряженный осколок",
   "item.first_mod.charged_fragment": "Заряженный осколок",
   "item.first_mod.wand": "Посох",
+  "item.first_mod.charged_wand": "Заряженный посох",
   "block.first_mod.discharged_glass": "Разряженное стекло",
   "creativetab.first_mod.main_tab": "Предметы мода"
 }

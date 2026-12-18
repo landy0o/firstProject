@@ -3,6 +3,7 @@ package com.example.examplemod;
 
 
 import com.example.examplemod.items.ChargedFragment;
+import com.example.examplemod.items.ChargedWand;
 import com.example.examplemod.items.DischargedFragment;
 import com.example.examplemod.items.Wand;
 import net.minecraft.world.item.BlockItem;
@@ -49,5 +50,7 @@ public class ModItems {
     public static final RegistryObject<Item> CHARGED_FRAGMENT_ITEM = register("charged_fragment", ChargedFragment::new);
 
     public static final RegistryObject<Item> WAND_ITEM = register("wand", Wand::new);
+
+    public static final RegistryObject<Item> CHARGED_WAND_ITEM = register("charged_wand", ChargedWand::new);
 
 }
