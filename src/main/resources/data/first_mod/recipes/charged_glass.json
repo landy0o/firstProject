@@ -4,7 +4,7 @@
   "cookingtime": 20,
   "experience": 0,
   "ingredient": {
-    "item": "first_mod:discharged_glass"
+    "item": "first_mod:discharged_fragment"
   },
-  "result": "first_mod:charged_glass"
+  "result": "first_mod:charged_fragment"
 }

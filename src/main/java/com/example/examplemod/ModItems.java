@@ -2,6 +2,7 @@ package com.example.examplemod;
 
 
 
+import com.example.examplemod.items.ChargedFragment;
 import com.example.examplemod.items.DischargedFragment;
 import com.example.examplemod.items.Wand;
 import net.minecraft.world.item.BlockItem;
@@ -44,6 +45,8 @@ public class ModItems {
     public static final RegistryObject<Item> DISCHARGED_GLASS_ITEM = register_base_on_block(ModBlocks.DISCHARGED_GLASS);
 
     public static final RegistryObject<Item> DISCHARGED_FRAGMENT_ITEM = register("discharged_fragment", DischargedFragment::new);
+
+    public static final RegistryObject<Item> CHARGED_FRAGMENT_ITEM = register("charged_fragment", ChargedFragment::new);
 
     public static final RegistryObject<Item> WAND_ITEM = register("wand", Wand::new);
 
