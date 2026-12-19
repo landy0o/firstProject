@@ -17,4 +17,7 @@
   "advancements.first_mod.get_charged_wand.description": "Получить заряженый посох",
   "advancements.first_mod.use_charged_wand.title": "Заряди с помощью магии!",
   "advancements.first_mod.use_charged_wand.description": "Заряди с помощью заряженного посоха",
+  "item.first_mod.oil_bucket": "Ведро нефти",
+  "block.first_mod.oil": "Нефть",
+  "fluid_type.first_mod.oil": "Нефть"
 }

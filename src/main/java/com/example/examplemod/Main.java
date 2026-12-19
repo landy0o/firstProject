@@ -22,6 +22,11 @@ public class Main {
 
         ModBlocks.BLOCKS_REGISTER.register(modEventBus);
         ModItems.ITEMS_REGISTER.register(modEventBus);
+
+        ModFluids.FLUID_TYPES_REGISTER.register(modEventBus);
+        ModFluids.FLUIDS_REGISTER.register(modEventBus);
+
         ModCreativeModeTabs.register(modEventBus);
+
     }
 }

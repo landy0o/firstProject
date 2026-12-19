@@ -17,4 +17,7 @@
   "advancements.first_mod.get_charged_wand.description": "Got the charged wand!",
   "advancements.first_mod.use_charged_wand.title": "Charge It By Magic!",
   "advancements.first_mod.use_charged_wand.description": "Charge it by charged wand",
+  "item.first_mod.oil_bucket": "Oil Bucket",
+  "block.first_mod.oil": "Oil",
+  "fluid_type.first_mod.oil": "Oil"
 }
