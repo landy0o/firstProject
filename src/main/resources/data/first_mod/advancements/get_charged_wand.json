@@ -1,0 +1,32 @@
+{
+  "display": {
+    "background": "minecraft:textures/gui/advancements/backgrounds/stone.png",
+    "icon": {
+      "item": "first_mod:charged_wand"
+    },
+    "title": {
+      "translate": "advancements.first_mod.get_charged_wand.title"
+    },
+    "description": {
+      "translate": "advancements.first_mod.get_charged_wand.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "get_item": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "first_mod:charged_wand"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

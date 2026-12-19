@@ -8,5 +8,13 @@
   "item.first_mod.wand": "Посох",
   "item.first_mod.charged_wand": "Заряженный посох",
   "block.first_mod.discharged_glass": "Разряженное стекло",
-  "creativetab.first_mod.main_tab": "Предметы мода"
+  "creativetab.first_mod.main_tab": "Предметы мода",
+  "advancements.first_mod.use_wand.title": "Сила магии!",
+  "advancements.first_mod.use_wand.description": "Использовать посох",
+  "advancements.first_mod.get_wand.title": "Магия получена!",
+  "advancements.first_mod.get_wand.description": "Получить магический посох",
+  "advancements.first_mod.get_charged_wand.title": "Сельнейшая Магия получена!",
+  "advancements.first_mod.get_charged_wand.description": "Получить заряженый посох",
+  "advancements.first_mod.use_charged_wand.title": "Заряди с помощью магии!",
+  "advancements.first_mod.use_charged_wand.description": "Заряди с помощью заряженного посоха",
 }

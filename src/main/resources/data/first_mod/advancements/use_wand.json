@@ -1,0 +1,34 @@
+{
+  "parent": "first_mod:get_wand",
+  "display": {
+    "icon": {
+      "item": "first_mod:wand"
+    },
+    "title": {
+      "translate": "advancements.first_mod.use_wand.title"
+    },
+    "description": {
+      "translate": "advancements.first_mod.use_wand.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "use_staff": {
+      "trigger": "minecraft:item_used_on_block",
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:match_tool",
+            "predicate": {
+              "items": [
+                "first_mod:wand"
+              ]
+            }
+          }
+        ]
+      }
+    }
+  }
+}

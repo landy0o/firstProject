@@ -8,5 +8,13 @@
   "item.first_mod.wand": "Wand",
   "item.first_mod.charged_wand": "Charged wand",
   "block.first_mod.discharged_glass": "Discharged glass",
-  "creativetab.first_mod.main_tab": "My Mod Items"
+  "creativetab.first_mod.main_tab": "My Mod Items",
+  "advancements.first_mod.use_wand.title": "Magic Power!",
+  "advancements.first_mod.use_wand.description": "Use the magic wand",
+  "advancements.first_mod.get_wand.title": "Got Magic!",
+  "advancements.first_mod.get_wand.description": "Got the magic wand",
+  "advancements.first_mod.get_charged_wand.title": "Got Overpowerd Magic!",
+  "advancements.first_mod.get_charged_wand.description": "Got the charged wand!",
+  "advancements.first_mod.use_charged_wand.title": "Charge It By Magic!",
+  "advancements.first_mod.use_charged_wand.description": "Charge it by charged wand",
 }
